@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Token Launch Radar — pre-token protocols, live narratives, wallet watch</title>
+<meta name="description" content="Track Solana protocols that have not launched a token yet, see which narratives are gaining share, generate a daily market brief, and watch any public wallet read-only. Market data: CoinGecko API (live mode). Protocol TVL: DefiLlama snapshot.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Solana Token Launch Radar</h1>
+    <p class="sub">Pre-token Solana protocols ranked by implied launch value — with narrative rotation, a daily brief generator, and a read-only wallet watch.</p>
+  </div>
+  <div class="badge" id="modeBadge">Loading data…</div>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<main>
+  <section class="panel" id="rotationPanel">
+    <h2>Narrative rotation <span class="hint">Solana pre-token TVL by narrative</span></h2>
+    <p class="note" id="rotationNote"></p>
+    <div id="rotation"></div>
+    <div class="movers">
+      <div><h3>7d gainers</h3><ul id="gainers"></ul></div>
+      <div><h3>7d losers</h3><ul id="losers"></ul></div>
+    </div>
+  </section>
+
+  <section class="panel" id="briefPanel">
+    <h2>Daily brief generator</h2>
+    <p class="note">One click turns today's radar data into a shareable English brief. Numbers come from the dataset shown on this page — nothing is invented.</p>
+    <button id="briefBtn" class="primary">Generate today's brief</button>
+    <button id="copyBtn">Copy brief</button>
+    <textarea id="briefOut" rows="12" placeholder="Your brief will appear here…"></textarea>
+  </section>
+
+  <section class="panel" id="walletPanel">
+    <h2>Wallet watch <span class="hint">read-only · public address only</span></h2>
+    <p class="note">Paste any <b>public</b> Solana address. We query the public RPC for SOL balance, SPL holdings and recent activity, then match the wallet profile against pre-token radar protocols. This page never signs, never trades, and never asks for a private key or seed phrase.</p>
+    <div class="walletRow">
+      <input id="walletInput" type="text" placeholder="Solana public address (e.g. your own wallet address)" autocomplete="off" spellcheck="false">
+      <button id="walletBtn" class="primary">Watch wallet</button>
+      <button id="walletExample">Try example</button>
+    </div>
+    <div id="walletOut" class="walletOut"></div>
+  </section>
+
+  <section class="panel" id="boardPanel">
+    <h2>Pre-token radar board</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search protocol…">
+      <select id="chainSel"></select>
+      <select id="catSel"></select>
+      <select id="sortSel">
+        <option value="implied">Sort: implied value</option>
+        <option value="tvl">Sort: TVL</option>
+        <option value="change">Sort: 7d change</option>
+        <option value="rank">Sort: radar rank</option>
+      </select>
+    </div>
+    <p class="note" id="boardNote"></p>
+    <div class="tableWrap"><table>
+      <thead><tr><th>#</th><th>Protocol</th><th>Category</th><th>TVL</th><th>7d</th><th>Implied value</th><th>Chains</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table></div>
+  </section>
+
+  <section class="panel" id="detail" hidden>
+    <h2 id="dName"></h2>
+    <div id="dBody"></div>
+  </section>
+</main>
+
+<footer>
+  <p id="attribution"></p>
+  <p>Research tool, not financial advice. Pre-token farming puts real capital at risk; points may never convert to a token. Implied value = TVL × category multiple × growth × maturity (see README).</p>
+</footer>
+
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

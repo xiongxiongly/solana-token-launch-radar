@@ -1,0 +1,430 @@
+{
+  "_meta": {
+    "mode": "snapshot",
+    "as_of": "2026-12-08",
+    "source": "Token Radar board built from the DefiLlama free-API snapshot crawled 2026-12-08 04:59 UTC (121 verified pre-token protocols, board of 210 rows). Aggregates computed locally; run scripts/fetch_coingecko.py with COINGECKO_API_KEY to replace this file with live CoinGecko data.",
+    "live_replacement": "scripts/fetch_coingecko.py (requires COINGECKO_API_KEY)",
+    "attribution": "Protocol TVL data: DefiLlama (snapshot). Live mode market data: CoinGecko API."
+  },
+  "solana_overview": {
+    "protocols": 38,
+    "tvl_usd": 6500351754,
+    "implied_value_usd": 1254988812,
+    "tvl_weighted_change_7d_pct": 0.37
+  },
+  "all_chains_overview": {
+    "protocols": 210,
+    "tvl_usd": 16255705367,
+    "implied_value_usd": 3176525700,
+    "tvl_weighted_change_7d_pct": 9.91
+  },
+  "narratives": [
+    {
+      "protocols": 12,
+      "tvl_usd": 5489894275,
+      "implied_value_usd": 1077731823,
+      "tvl_weighted_change_7d_pct": 0.88,
+      "name": "Yield & Vaults",
+      "tvl_share_pct": 84.46,
+      "top_protocols": [
+        {
+          "name": "Steakhouse Financial",
+          "slug": "steakhouse-financial",
+          "tvl_usd": 2753981495,
+          "change_7d": -2.1935,
+          "implied_value_usd": 534937903
+        },
+        {
+          "name": "Gauntlet",
+          "slug": "gauntlet",
+          "tvl_usd": 1577685462,
+          "change_7d": 5.645,
+          "implied_value_usd": 318596039
+        },
+        {
+          "name": "Upshift",
+          "slug": "upshift",
+          "tvl_usd": 499083733,
+          "change_7d": 8.3117,
+          "implied_value_usd": 109892409
+        }
+      ]
+    },
+    {
+      "protocols": 3,
+      "tvl_usd": 532230615,
+      "implied_value_usd": 119708603,
+      "tvl_weighted_change_7d_pct": 0.92,
+      "name": "RWA",
+      "tvl_share_pct": 8.19,
+      "top_protocols": [
+        {
+          "name": "OnRe",
+          "slug": "onre",
+          "tvl_usd": 308882355,
+          "change_7d": 0.1082,
+          "implied_value_usd": 66095536
+        },
+        {
+          "name": "Plume Vaults",
+          "slug": "plume-vaults",
+          "tvl_usd": 211537977,
+          "change_7d": -3.081,
+          "implied_value_usd": 50001031
+        },
+        {
+          "name": "Theo Network thBill",
+          "slug": "theo-network-thbill",
+          "tvl_usd": 11810283,
+          "change_7d": 94.0117,
+          "implied_value_usd": 3612036
+        }
+      ]
+    },
+    {
+      "protocols": 10,
+      "tvl_usd": 212333128,
+      "implied_value_usd": 10703913,
+      "tvl_weighted_change_7d_pct": -9.51,
+      "name": "Staking & LST",
+      "tvl_share_pct": 3.27,
+      "top_protocols": [
+        {
+          "name": "Adrastea Validator",
+          "slug": "adrastea-validator",
+          "tvl_usd": 22106682,
+          "change_7d": -16.7108,
+          "implied_value_usd": 3764064
+        },
+        {
+          "name": "Bitget SOL",
+          "slug": "bitget-sol",
+          "tvl_usd": 33224299,
+          "change_7d": -5.9757,
+          "implied_value_usd": 1400235
+        },
+        {
+          "name": "STKESOL by SOL Strategies",
+          "slug": "stkesol-by-sol-strategies",
+          "tvl_usd": 42064631,
+          "change_7d": -13.9356,
+          "implied_value_usd": 1384152
+        }
+      ]
+    },
+    {
+      "protocols": 3,
+      "tvl_usd": 103790590,
+      "implied_value_usd": 10564762,
+      "tvl_weighted_change_7d_pct": -9.19,
+      "name": "Credit & Lending",
+      "tvl_share_pct": 1.6,
+      "top_protocols": [
+        {
+          "name": "Project 0",
+          "slug": "project-0",
+          "tvl_usd": 48867055,
+          "change_7d": -9.8516,
+          "implied_value_usd": 4421071
+        },
+        {
+          "name": "marginfi Lending",
+          "slug": "marginfi-lending",
+          "tvl_usd": 27713022,
+          "change_7d": -11.9875,
+          "implied_value_usd": 3449281
+        },
+        {
+          "name": "Templar Lending",
+          "slug": "templar-lending",
+          "tvl_usd": 27210513,
+          "change_7d": -5.153,
+          "implied_value_usd": 2694410
+        }
+      ]
+    },
+    {
+      "protocols": 4,
+      "tvl_usd": 59280705,
+      "implied_value_usd": 10004588,
+      "tvl_weighted_change_7d_pct": -2.8,
+      "name": "Perps & Derivatives",
+      "tvl_share_pct": 0.91,
+      "top_protocols": [
+        {
+          "name": "GMX Solana",
+          "slug": "gmx-solana",
+          "tvl_usd": 22620052,
+          "change_7d": -4.5855,
+          "implied_value_usd": 3848071
+        },
+        {
+          "name": "Phoenix Perp",
+          "slug": "phoenix-perp",
+          "tvl_usd": 22522562,
+          "change_7d": -2.6199,
+          "implied_value_usd": 3742190
+        },
+        {
+          "name": "BULK",
+          "slug": "bulk",
+          "tvl_usd": 7473241,
+          "change_7d": 0.4638,
+          "implied_value_usd": 1212635
+        }
+      ]
+    },
+    {
+      "protocols": 4,
+      "tvl_usd": 49092024,
+      "implied_value_usd": 12579725,
+      "tvl_weighted_change_7d_pct": 10.26,
+      "name": "Trading & DEX",
+      "tvl_share_pct": 0.76,
+      "top_protocols": [
+        {
+          "name": "BisonFi",
+          "slug": "bisonfi",
+          "tvl_usd": 20001683,
+          "change_7d": -3.095,
+          "implied_value_usd": 4242601
+        },
+        {
+          "name": "Manifest Trade",
+          "slug": "manifest-trade",
+          "tvl_usd": 9084105,
+          "change_7d": 73.6522,
+          "implied_value_usd": 3689946
+        },
+        {
+          "name": "Tessera V",
+          "slug": "tessera-v",
+          "tvl_usd": 11128196,
+          "change_7d": -3.7732,
+          "implied_value_usd": 2348199
+        }
+      ]
+    },
+    {
+      "protocols": 1,
+      "tvl_usd": 29173196,
+      "implied_value_usd": 5121457,
+      "tvl_weighted_change_7d_pct": -15.31,
+      "name": "Stablecoins",
+      "tvl_share_pct": 0.45,
+      "top_protocols": [
+        {
+          "name": "Hylo Protocol",
+          "slug": "hylo-protocol",
+          "tvl_usd": 29173196,
+          "change_7d": -15.3091,
+          "implied_value_usd": 5121457
+        }
+      ]
+    },
+    {
+      "protocols": 1,
+      "tvl_usd": 24557221,
+      "implied_value_usd": 8573941,
+      "tvl_weighted_change_7d_pct": 5.06,
+      "name": "Infrastructure",
+      "tvl_share_pct": 0.38,
+      "top_protocols": [
+        {
+          "name": "Pacifica Bridge",
+          "slug": "pacifica-bridge",
+          "tvl_usd": 24557221,
+          "change_7d": 5.0591,
+          "implied_value_usd": 8573941
+        }
+      ]
+    }
+  ],
+  "solana_top_implied": [
+    {
+      "name": "Steakhouse Financial",
+      "slug": "steakhouse-financial",
+      "category": "Risk Curators",
+      "tvl_usd": 2753981495,
+      "change_7d": -2.1935,
+      "implied_value_usd": 534937903,
+      "rank": 1
+    },
+    {
+      "name": "Gauntlet",
+      "slug": "gauntlet",
+      "category": "Risk Curators",
+      "tvl_usd": 1577685462,
+      "change_7d": 5.645,
+      "implied_value_usd": 318596039,
+      "rank": 2
+    },
+    {
+      "name": "Upshift",
+      "slug": "upshift",
+      "category": "Onchain Capital Allocator",
+      "tvl_usd": 499083733,
+      "change_7d": 8.3117,
+      "implied_value_usd": 109892409,
+      "rank": 5
+    },
+    {
+      "name": "OnRe",
+      "slug": "onre",
+      "category": "RWA",
+      "tvl_usd": 308882355,
+      "change_7d": 0.1082,
+      "implied_value_usd": 66095536,
+      "rank": 8
+    },
+    {
+      "name": "Plume Vaults",
+      "slug": "plume-vaults",
+      "category": "RWA",
+      "tvl_usd": 211537977,
+      "change_7d": -3.081,
+      "implied_value_usd": 50001031,
+      "rank": 11
+    },
+    {
+      "name": "RockawayX",
+      "slug": "rockawayx",
+      "category": "Risk Curators",
+      "tvl_usd": 292506628,
+      "change_7d": -2.5459,
+      "implied_value_usd": 48670961,
+      "rank": 12
+    },
+    {
+      "name": "Hyperithm",
+      "slug": "hyperithm",
+      "category": "Risk Curators",
+      "tvl_usd": 221638535,
+      "change_7d": -4.375,
+      "implied_value_usd": 42576643,
+      "rank": 14
+    },
+    {
+      "name": "Pacifica Bridge",
+      "slug": "pacifica-bridge",
+      "category": "Bridge",
+      "tvl_usd": 24557221,
+      "change_7d": 5.0591,
+      "implied_value_usd": 8573941,
+      "rank": 56
+    },
+    {
+      "name": "Exponent Yield Exchange",
+      "slug": "exponent-yield-exchange",
+      "category": "Yield",
+      "tvl_usd": 45177163,
+      "change_7d": -1.3185,
+      "implied_value_usd": 7190417,
+      "rank": 65
+    },
+    {
+      "name": "Hylo Protocol",
+      "slug": "hylo-protocol",
+      "category": "Dual-Token Stablecoin",
+      "tvl_usd": 29173196,
+      "change_7d": -15.3091,
+      "implied_value_usd": 5121457,
+      "rank": 82
+    }
+  ],
+  "solana_gainers_7d": [
+    {
+      "name": "Theo Network thBill",
+      "slug": "theo-network-thbill",
+      "category": "RWA",
+      "tvl_usd": 11810283,
+      "change_7d": 94.0117,
+      "implied_value_usd": 3612036,
+      "rank": 110
+    },
+    {
+      "name": "Manifest Trade",
+      "slug": "manifest-trade",
+      "category": "Dexs",
+      "tvl_usd": 9084105,
+      "change_7d": 73.6522,
+      "implied_value_usd": 3689946,
+      "rank": 108
+    },
+    {
+      "name": "Japan Staked SOL",
+      "slug": "japan-staked-sol",
+      "category": "Liquid Staking",
+      "tvl_usd": 19655590,
+      "change_7d": 20.3675,
+      "implied_value_usd": 672661,
+      "rank": 199
+    },
+    {
+      "name": "Upshift",
+      "slug": "upshift",
+      "category": "Onchain Capital Allocator",
+      "tvl_usd": 499083733,
+      "change_7d": 8.3117,
+      "implied_value_usd": 109892409,
+      "rank": 5
+    },
+    {
+      "name": "Gauntlet",
+      "slug": "gauntlet",
+      "category": "Risk Curators",
+      "tvl_usd": 1577685462,
+      "change_7d": 5.645,
+      "implied_value_usd": 318596039,
+      "rank": 2
+    }
+  ],
+  "solana_losers_7d": [
+    {
+      "name": "Adrastea Validator",
+      "slug": "adrastea-validator",
+      "category": "Staking Pool",
+      "tvl_usd": 22106682,
+      "change_7d": -16.7108,
+      "implied_value_usd": 3764064,
+      "rank": 103
+    },
+    {
+      "name": "marginfi LST",
+      "slug": "marginfi-lst",
+      "category": "Liquid Staking",
+      "tvl_usd": 7053651,
+      "change_7d": -16.4802,
+      "implied_value_usd": 323621,
+      "rank": 207
+    },
+    {
+      "name": "Hylo Protocol",
+      "slug": "hylo-protocol",
+      "category": "Dual-Token Stablecoin",
+      "tvl_usd": 29173196,
+      "change_7d": -15.3091,
+      "implied_value_usd": 5121457,
+      "rank": 82
+    },
+    {
+      "name": "Hylo LSTs",
+      "slug": "hylo-lsts",
+      "category": "Liquid Staking",
+      "tvl_usd": 15528891,
+      "change_7d": -15.1122,
+      "implied_value_usd": 545509,
+      "rank": 200
+    },
+    {
+      "name": "Definity Staked SOL",
+      "slug": "definity-staked-sol",
+      "category": "Liquid Staking",
+      "tvl_usd": 24453416,
+      "change_7d": -13.965,
+      "implied_value_usd": 701074,
+      "rank": 198
+    }
+  ],
+  "coingecko": null
+}
