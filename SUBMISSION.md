@@ -14,7 +14,7 @@ Analytics, Data & Media (Long Tail Hackathon by Superteam & CoinGecko)
 ## Links
 - Live app / demo: https://xiongxiongly.github.io/solana-token-launch-radar/ (static site; deploy `index.html` + `app.js` + `app.css` + `data/` to any static host, or judge from the repo with `python3 -m http.server 8000`)
 - GitHub repo (public): https://github.com/xiongxiongly/solana-token-launch-radar
-- Demo video (≤3 min): _TODO_VIDEO_URL_
+- Demo video (≤3 min): https://youtu.be/IdhRJs2OptY
 - Screenshots: see `screenshots/` in the repo (also embedded in README)
 
 ## Description (paste-ready)
@@ -36,7 +36,7 @@ Solana Token Launch Radar tracks protocols that run real TVL on Solana but have 
 ## Team
 - Name / handle: Alex Lin (@alexlin on Superteam Earn)
 - X (Twitter): @5nexiong
-- Solana wallet for prizes (public address only): _TODO_PUBLIC_WALLET_ADDRESS_
+- Solana wallet for prizes (public address only): Superteam Earn profile wallet (Alex Lin, @alexlin) — rewards land in the Earn embedded wallet and are withdrawn to the entrant's own Solana wallet
 - Contact email: 2nexiong@gmail.com
 
 ## Judging checklist (self-check before submitting)

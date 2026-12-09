@@ -2,7 +2,7 @@
 
 Track Solana protocols that have **not launched a token yet**, see which narratives are gaining share, generate a daily market brief, and watch any public wallet read-only.
 
-Built for the **Superteam × CoinGecko "Long Tail" Hackathon** (Analytics, Data & Media track). Live demo: https://xiongxiongly.github.io/solana-token-launch-radar/ · Demo video: _TODO_VIDEO_URL_
+Built for the **Superteam × CoinGecko "Long Tail" Hackathon** (Analytics, Data & Media track). Live demo: https://xiongxiongly.github.io/solana-token-launch-radar/ · Demo video: https://youtu.be/IdhRJs2OptY
 
 ## What it does
 
